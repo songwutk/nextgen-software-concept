@@ -2,6 +2,12 @@
 
 คลังเอกสารแนวคิด แบบออกแบบสถาปัตยกรรม และมาตรฐานความปลอดภัยสำหรับซอฟต์แวร์ยุคใหม่ (Next-Generation / Headless Agentic Software)
 
+## สารบัญเอกสาร
+
+| เอกสาร | หัวข้อ | สถานะ |
+|---|---|---|
+| [docs/agentic-secure-input-design.md](./docs/agentic-secure-input-design.md) | แบบออกแบบ Input ที่ปลอดภัย สำหรับ Agentic Software (Non-repudiation, 3-Tier Risk, Audit Log) | Draft (อ้างอิง Issue #1) |
+
 ## โครงสร้างคลังเอกสาร
 
 | พาธ | คำอธิบาย |
