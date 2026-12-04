@@ -1,0 +1,23 @@
+# Secrets & environment variables
+.env
+.env.*
+*.key
+*.pem
+token*
+credentials*
+
+# Local databases
+*.sqlite
+*.sqlite3
+
+# Dependencies & build caches
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
