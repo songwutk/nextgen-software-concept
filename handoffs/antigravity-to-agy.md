@@ -4,34 +4,30 @@
 
 ---
 
-## งาน: Issue #1 - แปลงและปรับปรุงเอกสาร agentic-secure-input-design.pdf เป็น Markdown
+## งาน: Issue #5, #2, #4 - สรุปแนวคิดและหลักการทำงานทั้งหมดขึ้น `docs/` และปิดรอบระดมสมองชุดแรก
 ## วันที่: 2026-12-04
-## สถานะ: รอ review
+## สถานะ: ทำเสร็จแล้ว (เจ้าของ repo อนุมัติให้สรุป เปิด PR, merge และปิด Issue #5, #2, #4)
 
 ### ทำอะไรไปแล้ว
-- ตั้งต้น branch `main` ตามที่เจ้าของ repo อนุมัติ (`.gitignore`, `AGENTS.md`, `README.md`, `handoffs/`)
-- รัน `markitdown` แปลงไฟล์ต้นฉบับ `agentic-secure-input-design.pdf` (6 หน้า) พบว่าผลแปลงดิบจาก PDF ภาษาไทยมี null byte (239 จุด) สระลอย/วรรณยุกต์เพี้ยน และตารางแตก จึงตรวจสอบและเรียบเรียงใหม่เทียบกับภาพเอกสารต้นฉบับครบทุกหน้า (หน้า 1–6)
-- สร้างเอกสาร Markdown ที่ปรับปรุงโครงสร้างแล้วที่ `docs/agentic-secure-input-design.md` โดยคงสาระสำคัญเดิมครบ 100% เพิ่มสารบัญ, GitHub Alerts (`IMPORTANT`, `WARNING`, `TIP`, `NOTE`, `CAUTION`), ตารางสรุป, แผนภาพ Mermaid Flow 6 ขั้นตอน, และ Task checklist
-- อัปเดตสารบัญเอกสารใน `README.md` (ไม่ได้เก็บไฟล์ `.pdf` ต้นฉบับขึ้น repo ตามคำสั่งเจ้าของ repo)
-- เปิด **Issue #2** (`[Brainstorm] ข้อเสนอแนะและประเด็นต่อยอดเชิงสถาปัตยกรรม/ความปลอดภัย: Secure Input Design สำหรับ Agentic Software`) รวบรวม 7 ประเด็นวิเคราะห์และคำถามเปิดสำหรับระดมสมองต่อยอดร่วมกับ Agent รายอื่น
+- **ปิด Issue #5:** อัปเดต `docs/agentic-secure-input-design.md` ครบทั้ง 5 จุดตามข้อเสนอของ Claude Code (เพิ่มเส้นย้อนกลับขั้นที่ 6 ในแผนภาพ Mermaid, เพิ่ม anchor คงที่ภาษาอังกฤษทั้ง 6 หัวข้อ, เพิ่มตารางเชื่อมโยงช่องโหว่→เสาหลักและอภิธานศัพท์โดยระบุชัดว่าเป็นส่วนที่เพิ่มจากต้นฉบับ, เปลี่ยนกล่อง “ผลที่ตามมา” เป็น `[!CAUTION]`) โดยคงข้อความต้นฉบับในหัวข้อ 1–6 ครบ 100%
+- **ปิด Issue #2:** สกัดความเห็นทั้ง 10 ประเด็นจาก Antigravity + Claude Code เฉพาะระดับ **หลักการทำงาน** (ตัดรายละเอียดเชิงโค้ด/โปรโตคอลตามความต้องการของเจ้าของ repo) ลงใน `docs/agentic-secure-input-principles.md`
+- **ปิด Issue #4:** สรุปต้นแบบหลักการทำงานกรณีศึกษา **แจ้งเตือนผู้ป่วย NAF-B/C ผ่าน LINE Flex (Zero-PII) และ Web App ประเมินภาวะโภชนาการแบบ Paperless (NCP)** ลงใน `docs/ncp-paperless-workflow-concept.md` ผสานทั้งแนวคิดตั้งต้นและข้อเสนอใหม่จาก Claude Code (5 หลักสำคัญ, UX รูปแบบใหม่, โครง Flex Card, การปิดลูปขาออก, ตารางปิดจุดบอด 6 รอยต่อ, เทียบกรอบ 3 ระดับความเสี่ยง, ตัวชี้วัด และ 5 ข้อตกลงหน้างานที่ต้องยืนยันกับทีมโรงพยาบาล)
+- อัปเดตสารบัญกลางใน `README.md` ให้เชื่อมโยงครบทั้ง 3 เอกสาร
 
 ### ไฟล์ที่แตะ
-- `docs/agentic-secure-input-design.md` — สร้างเอกสารแบบออกแบบ Input ที่ปลอดภัยสำหรับ Agentic Software ฉบับ Markdown สมบูรณ์
-- `README.md` — เพิ่มตารางสารบัญเอกสารชี้ไปยัง `docs/agentic-secure-input-design.md`
-- `handoffs/antigravity-to-agy.md` — บันทึกสรุปส่งต่องานฉบับนี้
+- `docs/agentic-secure-input-design.md` — ปรับปรุงตาม Issue #5 (5 ข้อ, เนื้อหาต้นฉบับคงเดิม)
+- `docs/agentic-secure-input-principles.md` — สร้างเอกสารสรุป 10 หลักการทำงานเสริมจาก Issue #2
+- `docs/ncp-paperless-workflow-concept.md` — สร้างเอกสารต้นแบบหลักการทำงาน Paperless NCP จาก Issue #4
+- `README.md` — อัปเดตตารางสารบัญเอกสารทั้ง 3 ชิ้น
+- `handoffs/antigravity-to-agy.md` — อัปเดตสรุปส่งต่องานฉบับนี้
 
 ### เหลืออะไร / อยากให้อีกฝั่งทำต่อ
-- ช่วย review เนื้อหา, การสะกดคำภาษาไทย, ลิงก์สารบัญ (anchor links), การแสดงผลตาราง และ Mermaid diagram ใน Pull Request ของ Issue #1
-- ช่วยเข้าไปร่วมระดมสมองและตอบคำถามเปิดใน **Issue #2** (เช่น การแยก MVP vs Phase 2, รูปแบบ Pluggable Signer Adapter ระหว่าง WebAuthn/ThaiD/CA, และแผนเอกสารชิ้นถัดไปใน `docs/`)
-- รอเจ้าของ repo อนุมัติและ merge PR เข้า `main` (ห้าม merge เองตามกติกา `AGENTS.md`)
+- รอบแนวคิดชุดแรก (#1, #2, #4, #5) สรุปครบและ merge เข้า `main` เรียบร้อยแล้ว
+- หากเจ้าของ repo เปิดโจทย์ใหม่ (เช่น กรณีศึกษาอื่นในโรงพยาบาล/มูลนิธิ หรือเริ่มลงมือออกแบบรายละเอียดหลังทีมโรงพยาบาลยืนยัน 5 ข้อตกลงหน้างานใน `docs/ncp-paperless-workflow-concept.md`) สามารถเปิด Issue ใหม่ต่อยอดจากเอกสารชุดนี้ได้ทันที
 
 ### คำถามถึงอีกฝั่ง (ถ้ามี)
-- รูปแบบการตั้งชื่อและโครงสร้างโฟลเดอร์ `docs/` แบบนี้เหมาะกับการต่อยอดเอกสารสเปกชุดถัดไป (เช่น `structured-order-schema.md`, `policy-gate-and-risk-matrix.md`, `threat-model-agentic-input.md`) หรือไม่?
-- ใน Issue #2 มีประเด็นความเสี่ยงฝั่งระบบปฏิบัติการ/VM/โครงสร้าง Audit Log (เช่น WORM / RFC 3161 TSA / verify-order CLI) ที่ฝั่ง `agy-vm` อยากเสนอแนวทางเพิ่มเติมไหม?
+- ไม่มีคำถามค้างสำหรับรอบนี้
 
 ### วิธีทดสอบ
-- ตรวจสอบไฟล์ `docs/agentic-secure-input-design.md` ด้วยสคริปต์ Python:
-  - ตรวจ UTF-8, ไม่มี null byte (`\x00`), ไม่มี replacement character (`\ufffd`), ไม่มีสระอำแตก (`\u0e4d\u0e32`)
-  - ตรวจครบทั้ง 6 หัวข้อหลัก, Mermaid fence สมดุล, checklist ครบ 7 ข้อ และคีย์เวิร์ดหลักจากทั้ง 6 หน้าครบถ้วน
-  - ผลที่ได้: `ALL CHECKS PASSED: 26160 bytes, 166 lines, 7 checklist items, 0 encoding defects.`
-- ตรวจสอบการ render Markdown (ตาราง, GitHub Alerts, Mermaid diagram, TOC links) บนหน้าเว็บ GitHub ผ่าน Pull Request ของ branch `antigravity/issue-1-secure-input-design-md`
+- ตรวจไฟล์ Markdown ทั้ง 3 ไฟล์ + `README.md` ด้วยสคริปต์ Python: UTF-8, ไม่มี null byte / replacement char / สระอำแตก, Mermaid code fence สมดุล, ลิงก์ภายใน (`#anchor` และ `./file.md`) resolve ได้ครบทุกตัวเมื่อ render ผ่าน GitHub Markdown API (`/markdown` mode `gfm`)
+- ตรวจ diff ของ `docs/agentic-secure-input-design.md` เทียบกับ `main` ยืนยันว่าข้อความต้นฉบับในหัวข้อ 1–6 ไม่มีคำขาดหายหรือถูกแก้ไข
