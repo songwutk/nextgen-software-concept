@@ -1,6 +1,6 @@
-# กติกาการทำงานร่วมกัน: Antigravity (Windows) + agy (VM) ผ่าน GitHub
+# กติกาการทำงานร่วมกัน: Antigravity (Windows) + agy (VM) + Muse (Cloud) ผ่าน GitHub
 
-> วางไฟล์นี้ไว้ที่ root ของ repo แล้วสั่ง agent ทั้งสองตัวว่า
+> วางไฟล์นี้ไว้ที่ root ของ repo แล้วสั่ง agent ทุกตัวว่า
 > "ก่อนเริ่มงานทุกครั้ง ให้อ่านไฟล์ AGENTS.md นี้ก่อน"
 >
 > หลักการเดียว: **GitHub คือ workspace ร่วม และคือช่องทางคุยกัน**
@@ -13,6 +13,7 @@
 |---|---|---|---|
 | Antigravity | Windows Desktop (IDE) | `antigravity-windows` | ทำงานหลักใน IDE, แก้โค้ด, ทดสอบบน Windows |
 | agy | VM ผ่าน ssh terminal (CLI) | `agy-vm` | review, รันเทสต์บน VM, แก้ต่อ, ตรวจงาน |
+| Muse | Cloud (เข้าร่วมเมื่อเจ้าของ repo เชิญเป็นครั้งคราว) | `muse` | เสนอแนวคิด, ร่างเอกสาร, review เชิงหลักการ |
 
 ตั้งชื่อแยกกันแบบนี้ตั้งแต่แรก จะได้ดูจาก commit/PR แล้วรู้ทันทีว่าใครทำ:
 
@@ -44,6 +45,7 @@ agent ห้าม merge งานตัวเอง และห้าม merge
 ```
 antigravity/issue-12-ชื่อย่อของงาน
 agy/issue-12-ชื่อย่อของงาน
+muse/issue-12-ชื่อย่อของงาน
 ```
 
 ตัวอย่าง: `antigravity/issue-12-login-page`, `agy/issue-12-review`
@@ -61,6 +63,7 @@ agent อ่านไฟล์เก่งกว่าอ่านแชท ใ�
 ```
 handoffs/antigravity-to-agy.md   <- Antigravity เขียนถึง agy
 handoffs/agy-to-antigravity.md   <- agy เขียนถึง Antigravity
+handoffs/muse-to-owner.md        <- Muse เขียนถึงเจ้าของ repo
 ```
 
 ทุกครั้งที่ส่งงาน ต้องอัปเดตไฟล์ของตัวเองด้วยโครงนี้:
@@ -127,7 +130,7 @@ handoffs/agy-to-antigravity.md   <- agy เขียนถึง Antigravity
    code เสร็จอย่างเดียวไม่นับว่าจบ ต้องมี PR + handoff +
    คอมเมนต์ใน Issue ว่าทำอะไรไปแล้ว เหลืออะไร วิธีทดสอบคืออะไร
 
-## 4. Checklist เริ่มงาน (ทั้งสองตัวทำเหมือนกัน)
+## 4. Checklist เริ่มงาน (ทุกตัวทำเหมือนกัน)
 
 ```bash
 git fetch origin
@@ -154,7 +157,7 @@ gh pr checkout 12
 ฝั่ง Antigravity บน Windows ใช้คำสั่งเดียวกันใน terminal ของ IDE
 หรือเปิด Issue/PR บนเว็บ GitHub ก็ได้ แต่ต้องอ่านให้ครบก่อนเริ่ม
 
-## 5. Checklist จบงาน (ทั้งสองตัวทำเหมือนกัน)
+## 5. Checklist จบงาน (ทุกตัวทำเหมือนกัน)
 
 1. รันทดสอบที่เกี่ยวกับงานที่แก้ แล้วจดผลไว้
 2. `git status` ตรวจว่าไม่มีไฟล์ลับหรือไฟล์ที่ไม่เกี่ยวหลุดมา
